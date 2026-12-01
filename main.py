@@ -9,14 +9,15 @@ import os
 import sys
 
 LINE = "fix: prod broke Monday because the only engineer who understood Friday's deploy called in sick"
-# The joke: the Friday deploy was only ever "understood" by one person,
-# and Monday morning that person called in sick — so prod's entire
-# survival depended on a single human who is now unavailable. The setup
-# is a plain commit-message voice ("fix: prod broke Monday because..."),
-# the reversal lands on the last three words ("called in sick"), and the
-# excuse stays plausible: every engineer has met a deploy whose only
-# documentation was one colleague's memory. At 94 characters it reads
-# in one glance, well inside the kit's 1-200 character gate.
+# The joke: the Friday deploy lived in exactly one person's head, and
+# that person called in sick on Monday — so prod's survival hinged on a
+# single human who is now unavailable. The deadpan commit voice
+# ("fix: prod broke Monday because...") sets up a mundane bug report,
+# and the punchline lands on the last three words ("called in sick"):
+# the failure has no technical cause, only a staffing one. Plausible
+# because every engineer has met a deploy whose only documentation was
+# one colleague's memory. At 94 characters it reads in one glance,
+# well inside the kit's 1-200 character gate.
 
 MAX_CHARS = 200
 
@@ -57,7 +58,7 @@ def main():
         print("verification failed: unexpected surrounding whitespace", file=sys.stderr)
         return 1
 
-    print("wrote %s (%d chars)" % (path, len(text)))
+    print("wrote %s (%d chars, gate 1-200)" % (path, len(text)))
     return 0
 
 
